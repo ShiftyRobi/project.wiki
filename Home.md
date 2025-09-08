@@ -1,3 +1,4 @@
+https://github.com/ShiftyRobi/project/wiki
 # Эксперты:
 
 ## 1)@ShiftyRobi(Я)
