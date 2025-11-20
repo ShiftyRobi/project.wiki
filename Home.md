@@ -17,8 +17,8 @@ https://github.com/ShiftyRobi/project/wiki
 ### 📋 Основная документация
 | Документ | Описание | Статус |
 |----------|-----------|--------|
-| 📖 [Функциональные требования](https://github.com/your-team/financehub/wiki/Функциональные-требования) | Описание функций и пользовательских сценариев | ✅ Готово |
-| ⚙️ [Нефункциональные требования](https://github.com/your-team/financehub/wiki/Нефункциональные-требования) | Требования к качеству и производительности | ✅ Готово |
+| 📖 [Функциональные требования](https://github.com/ShiftyRobi/project/wiki/%D0%A4%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F) | Описание функций и пользовательских сценариев | ✅ Готово |
+| ⚙️ [Нефункциональные требования](https://github.com/ShiftyRobi/project/wiki/%D0%9D%D0%B5%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F) | Требования к качеству и производительности | ✅ Готово |
 | 🏗️ [Архитектура (HLD)](https://github.com/your-team/financehub/wiki/Архитектура) | High-Level Design системы | ✅ Готово |
 | 📊 [Структурная декомпозиция](https://github.com/your-team/financehub/wiki/Декомпозиция) | Декомпозиция проекта на задачи | ✅ Готово |
 
