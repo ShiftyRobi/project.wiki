@@ -53,7 +53,7 @@ gantt
     title План разработки FinanceHub
     dateFormat  YYYY-MM-DD
     section MVP
-    Функциональные требования     :done,    req1, 2024-01-01, 7d
+    Функциональные требования     :done,    req1, 2026-01-01, 7d
     Архитектура и дизайн          :done,    req2, after req1, 10d
     Бэкенд разработка             :active,  req3, after req2, 30d
     Фронтенд разработка           :         req4, after req3, 25d
